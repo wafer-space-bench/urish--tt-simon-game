@@ -50,7 +50,7 @@ tapeouts:
   tag: tinytapeout/ttgf26b/tt_um_urish_simon
   branch: tapeout/tinytapeout/ttgf26b/tt_um_urish_simon
   page: https://app.tinytapeout.com/shuttles/ttgf26b
-generated: '2026-10-17T12:56:36Z'
+generated: '2026-12-11T19:32:54Z'
 tooling: https://github.com/wafer-space/wafer.space-bench
 index: https://wafer-space-bench.github.io
 branches:
@@ -62,6 +62,7 @@ branches:
 - upstream/main
 - upstream/ttgf0p2
 - upstream/ttgf26a
+- upstream/ttgf26g
 - upstream/ttihp0p4
 - upstream/ttihp26a
 - upstream/ttihp26b

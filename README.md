@@ -39,6 +39,7 @@ Branches currently in this repository:
 - `upstream/main`
 - `upstream/ttgf0p2`
 - `upstream/ttgf26a`
+- `upstream/ttgf26g`
 - `upstream/ttihp0p4`
 - `upstream/ttihp26a`
 - `upstream/ttihp26b`
